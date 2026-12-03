@@ -1,13 +1,13 @@
 @font-face {
   font-family: Poppins;
-  src: url("assets/poppins-regular.woff") format("woff");
+  src: url("./poppins-regular.woff") format("woff");
   font-style: normal;
   font-weight: 400;
   font-display: swap;
 }
 @font-face {
   font-family: Poppins;
-  src: url("assets/poppins-bold.woff2") format("woff2");
+  src: url("./poppins-bold.woff2") format("woff2");
   font-style: normal;
   font-weight: 700;
   font-display: swap;
@@ -88,7 +88,7 @@ h3 { font-size: clamp(1.16rem, 1.5vw, 1.42rem); line-height: 1.24; margin-bottom
 .projeto { border-radius: .2rem; border-bottom-width: .65rem; transform: rotate(-9deg); }
 .band-note, .section-note { margin-top: 1.2rem; font-size: .9rem; }
 .milestone { position: relative; isolation: isolate; overflow: hidden; margin-top: 1.65rem; display: flex; align-items: center; gap: clamp(1rem, 4vw, 3.2rem); border-radius: .75rem; background: var(--deep); color: var(--white); padding: clamp(1.4rem, 3vw, 2.8rem); }
-.milestone::before { content: ""; position: absolute; inset: 0 0 0 55%; z-index: -1; background: url("assets/habita.svg") right 8% center / auto 180% no-repeat; opacity: .18; }
+.milestone::before { content: ""; position: absolute; inset: 0 0 0 55%; z-index: -1; background: url("./habita.svg") right 8% center / auto 180% no-repeat; opacity: .18; }
 .milestone > span { font: clamp(2.8rem, 6vw, 5.9rem)/1 Poppins, system-ui, sans-serif; letter-spacing: -.07em; color: #ff9066; }
 .section .milestone p, .section .territory-card p, .section.contact p:not(.label) { color: #eaf2f7; }
 .history { background: var(--cream); }
